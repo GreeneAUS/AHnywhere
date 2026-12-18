@@ -6,6 +6,12 @@ AHnywhere is a Windows app and a World of Warcraft Forever addon. It downloads t
 
 The download is one file, `AHnywhere-1.3.2.exe`. Copy it to any Windows PC and run it. It does not need a separate .NET install.
 
+## Made with AI
+
+AHnywhere is made with AI. Expect bugs.
+
+If one shows up, open a [pull request](https://github.com/GreeneAUS/AHnywhere/pulls) or an [issue](https://github.com/GreeneAUS/AHnywhere/issues), or send a message to [@GreeneAUS](https://github.com/GreeneAUS).
+
 ## What you need
 
 - Windows
