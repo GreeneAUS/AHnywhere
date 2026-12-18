@@ -1,0 +1,6 @@
+## Interface: 16001
+## Title: AHnywhere Data
+## Notes: Generated Forever price snapshot for the selected auction house. Safe to overwrite.
+## Version: 1.3.2
+
+Prices.lua

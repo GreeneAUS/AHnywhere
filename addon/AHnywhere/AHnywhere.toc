@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: AHnywhere
+## Notes: Forever auction prices for the house you select in AHnywhere, searchable away from the auction house
+## Version: 1.3.2
+## SavedVariables: AHnywhere_DB
+## Dependencies: AHnywhere_Data
+## OptionalDeps: Auctionator, CraftersJournal
+
+Remind.lua
+AHnywhere.lua

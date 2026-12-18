@@ -1,0 +1,9 @@
+secrets.json
+config.json
+data/
+app/bin/
+app/obj/
+dist/
+publish-one/
+publish-out/
+addon/AHnywhere_Data/Prices.lua
